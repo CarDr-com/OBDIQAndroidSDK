@@ -16,7 +16,7 @@ import com.cardr.cardrandroidsdk.ConnectionManager
 import com.cardr.cardrandroidsdk.DTCResponseModel
 import com.cardr.obdiqandroidsdk.VehicleEntries
 import com.cardr.obdiqandroidsdkapp.ui.theme.CarDrAndroidSDKTheme
-import com.repairclub.repaircludsdk.models.DeviceItem
+import com.repairclub.repairclubsdk.models.DeviceItem
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay

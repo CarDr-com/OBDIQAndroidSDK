@@ -38,7 +38,7 @@ import com.cardr.cardrandroidsdk.DTCResponse
 import com.cardr.cardrandroidsdk.DTCResponseModel
 import com.cardr.obdiqandroidsdk.VehicleEntries
 import com.cardr.obdiqandroidsdkapp.ui.theme.CarDrAndroidSDKTheme
-import com.repairclub.repaircludsdk.models.DeviceItem
+import com.repairclub.repairclubsdk.models.DeviceItem
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
@@ -233,6 +233,9 @@ private fun proceedWithPermissionsCheck(
                         )
                     }
 
+                    override fun didFetchMil(mil: String) {
+                    }
+
                     override fun didReceivedCode(model: List<DTCResponseModel>?) {
                         model?.let {
                             onDtcReceived(it)
@@ -255,7 +258,6 @@ private fun proceedWithPermissionsCheck(
 
                     override fun didDevicesFetch(foundedDevices: List<DeviceItem>?) {}
                     override fun didCheckScanStatus(status: String) {}
-                    override fun didFetchMil(mil: Boolean) {}
                     override fun didUpdateProgress(progressStatus: String, percent: String) {
                         Log.d("TAG", "didUpdateProgress: $percent")
                     }

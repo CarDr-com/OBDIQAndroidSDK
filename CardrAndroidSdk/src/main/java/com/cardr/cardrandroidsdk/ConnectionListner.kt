@@ -1,7 +1,7 @@
 package com.cardr.cardrandroidsdk
 
 import com.cardr.obdiqandroidsdk.VehicleEntries
-import com.repairclub.repaircludsdk.models.DeviceItem
+import com.repairclub.repairclubsdk.models.DeviceItem
 
 public interface ConnectionListner {
     public  fun didDevicesFetch(foundedDevices:List<DeviceItem>?)
